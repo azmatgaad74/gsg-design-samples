@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="night">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get Set Go home page: Before, Option 1, Option 2 (Design sample - nothing built)</title>
+<meta name="claude:search" content="A clickable design drawing of the Get Set Go diary home page of a food, exercise and weight app. It shows the page as it is today and two new designs: Option 1 one page with a jump bar, and Option 2 with three equal tabs (Meals, Exercise, Weight) under one summary like SugarScout. Tap the usual foods, water, quick exercise and weight log. Tables list every function and compare page height and the 40, 40, 20 split. Night and Day looks, phone-sized frame.">
+<style>
+:root{--p:#8E7CE0;--c:#F0A93B;--f:#2FB8A8;--ex:#E8836B;--wt:#6FA8E8;--ml:#D8C3A5}
+[data-theme=night]{--bg:#181614;--card:#26231F;--acc:#D8C3A5;--accs:#3A332B;--acct:#E9D7BC;--ink:#F2EFEA;--mut:#B1AEAA;--line:#4F4C48;--chip:#36322D;--onacc:#181614;--win:#13110F;--sunk:#1E1C19;--trk:#3B3732}
+[data-theme=day]{--bg:#F6F4F1;--card:#FFFFFF;--acc:#6B4E2E;--accs:#EFE5D6;--acct:#5A3F22;--ink:#1F1C1A;--mut:#5F5A55;--line:#CFC7BB;--chip:#EFE9DF;--onacc:#FFFFFF;--win:#ECE6DC;--sunk:#F1ECE4;--trk:#DDD5C8}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--win);color:var(--ink);font:14px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:12px 8px 40px}
+.wrap{max-width:430px;margin:0 auto}
+h1{font-size:16px;margin:2px 0}
+.label{display:inline-block;font-size:12px;font-weight:700;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--mut);margin:0 0 6px}
+.sm{font-size:12px;color:var(--mut)}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.seg button{font:inherit;font-size:13px;min-height:44px;padding:0 11px;border:0;background:transparent;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--onacc);font-weight:700}
+button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.hint{font-size:13px;font-weight:700;color:var(--acct);background:var(--accs);border-radius:12px;padding:8px 12px;margin:6px 0}
+.hide{display:none!important}
+.phone{width:360px;max-width:100%;margin:8px auto 0;background:var(--bg);border-radius:26px;border:1px solid var(--line);position:relative;overflow:hidden;height:760px;display:flex;flex-direction:column}
+.scr{flex:1;overflow-y:auto;overscroll-behavior:contain;position:relative;scroll-behavior:smooth}
+.in{display:block}
+.serif{font-family:Fraunces,Georgia,"Times New Roman",serif}
+/* ===== BEFORE: drawn the way the page is today (mixed sizes) ===== */
+.B .bar{display:flex;align-items:center;gap:6px;padding:8px 8px 8px 16px;background:linear-gradient(90deg,var(--accs),var(--bg));border-bottom:1px solid var(--line);min-height:56px}
+.B .bar b{font-size:20px;font-family:Fraunces,Georgia,serif}
+.B .pad{padding:12px 16px 24px}
+.B .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.B .ib svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.B .ib{all:unset;box-sizing:border-box;width:48px;height:48px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--acct);border-radius:50%}
+.B .streak{display:inline-flex;align-items:center;gap:4px;background:var(--accs);color:var(--acct);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:700}
+.B .ring{display:flex;align-items:center;gap:16px}
+.B .tile{display:flex;align-items:center;gap:12px;min-height:72px}
+.B .tile b{font-size:18px}.B .tile small{font-size:12px;color:var(--mut);display:block}
+.B .plus{all:unset;box-sizing:border-box;width:40px;height:40px;border-radius:50%;background:var(--acc);color:var(--onacc);display:flex;align-items:center;justify-content:center;font-size:22px;cursor:pointer;margin-left:auto}
+.B .meal{padding:14px 16px}
+.B .mh{display:flex;align-items:center;gap:4px}
+.B .mh b{font-size:17px}.B .mh span{font-size:13px;color:var(--mut)}
+.B .chip{all:unset;box-sizing:border-box;display:inline-block;border:1px solid var(--line);border-radius:999px;padding:7px 12px;font-size:13px;margin:4px 6px 0 0;cursor:pointer;white-space:nowrap}
+.B .btn2{all:unset;box-sizing:border-box;min-height:48px;padding:0 20px;border-radius:999px;border:1px solid var(--acc);color:var(--acct);font-size:16px;font-weight:700;display:inline-flex;align-items:center;cursor:pointer}
+.B .btn2.fill{background:var(--acc);color:var(--onacc)}
+.B .btn3{all:unset;box-sizing:border-box;min-height:38px;padding:0 14px;border-radius:999px;background:var(--acc);color:var(--onacc);font-size:14px;font-weight:700;display:inline-flex;align-items:center;cursor:pointer}
+.B .macs{display:flex;gap:10px;overflow-x:auto;margin-top:8px}
+.B .mac{flex:none;width:120px;border:1px solid var(--line);border-radius:14px;padding:12px;font-size:14px}
+.B .week{display:flex;gap:6px;justify-content:space-between}
+.B .wd{flex:1;text-align:center;border:1px solid var(--line);border-radius:12px;padding:6px 0;font-size:12px}
+.B .wd.on{background:var(--acc);color:var(--onacc);font-weight:700}
+.B .note{font-size:12px;color:var(--mut);text-align:center;padding:8px 0 16px}
+.B .trk{height:8px;border-radius:4px;background:var(--trk);overflow:hidden;margin-top:6px}.B .trk i{display:block;height:100%;background:var(--wt)}
+/* ===== AFTER: one scale, one button height ===== */
+.A{--t20:20px;--t16:16px;--t15:15px;--t13:13px;--bh:34px}
+.A .bar{display:flex;align-items:center;gap:2px;padding:0 6px 0 16px;background:linear-gradient(90deg,var(--accs),var(--bg));border-bottom:1px solid var(--line);height:52px}
+.A .bar .t{font:700 var(--t20)/1.2 Fraunces,Georgia,serif;letter-spacing:-.3px}
+.A .sp{flex:1}
+.A .ib{all:unset;box-sizing:border-box;width:34px;height:34px;display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--acct);border-radius:50%;position:relative;flex:none}
+.A .ib::after{content:"";position:absolute;inset:-5px}
+.A .ib svg,.A .btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.A .pad{padding:12px 12px 16px}
+.A .streak{display:inline-flex;align-items:center;gap:2px;height:var(--bh);padding:0 4px 0 12px;border-radius:999px;background:var(--accs);color:var(--acct);font-size:var(--t13);font-weight:700;margin-left:10px}
+.A .streak .ib{width:28px;height:28px}
+.A .week{display:flex;gap:4px;margin-bottom:12px}
+.A .wd{all:unset;box-sizing:border-box;flex:1;height:44px;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:var(--t13);line-height:1.2;color:var(--mut);cursor:pointer}
+.A .wd b{font-size:var(--t15);color:var(--ink);font-weight:600}
+.A .wd.on{background:var(--acc);color:var(--onacc)}.A .wd.on b{color:var(--onacc)}
+.A .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;margin-bottom:12px}
+.A .ct{display:flex;align-items:center;gap:8px;min-height:34px}
+.A .ct h3{margin:0;font:600 var(--t16)/1.3 Fraunces,Georgia,serif;letter-spacing:-.1px}
+.A .ct .r{margin-left:auto;font-size:var(--t13);color:var(--mut)}
+.A .btn{all:unset;box-sizing:border-box;height:var(--bh);padding:0 14px;border-radius:999px;border:1px solid var(--acc);color:var(--acct);font:600 var(--t15)/1 system-ui,sans-serif;display:inline-flex;align-items:center;gap:6px;cursor:pointer;position:relative;white-space:nowrap}
+.A .btn::after{content:"";position:absolute;inset:-5px 0}
+.A .btn.fill{background:var(--acc);color:var(--onacc);border-color:var(--acc)}
+.A .btn.sq{width:var(--bh);padding:0;justify-content:center}
+.A .chip{all:unset;box-sizing:border-box;height:var(--bh);padding:0 12px;border-radius:999px;border:1px solid var(--line);color:var(--ink);font:500 var(--t15)/1 system-ui,sans-serif;display:inline-flex;align-items:center;cursor:pointer;white-space:nowrap;flex:none;position:relative}
+.A .chip::after{content:"";position:absolute;inset:-5px 0}
+.A .chip.add{border-color:var(--acc);color:var(--acct)}
+.A .btn:focus-visible,.A .chip:focus-visible,.A .ib:focus-visible,.A .wd:focus-visible,.A .row:focus-visible,.A .jb:focus-visible,.A .tab:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.A .hero{display:flex;gap:16px;align-items:center}
+.A .big{font:700 28px/1 Fraunces,Georgia,serif}
+.A .lab{font-size:var(--t13);color:var(--mut)}
+.A .stat{display:flex;justify-content:space-between;font-size:var(--t15);min-height:26px;align-items:center}
+.A .stat b{font-weight:600}
+.A .m3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px}
+.A .mb{all:unset;box-sizing:border-box;cursor:pointer;display:block}
+.A .mb .lab{display:flex;justify-content:space-between}
+.A .trk{height:8px;border-radius:4px;background:var(--trk);overflow:hidden;margin-top:4px}.A .trk i{display:block;height:100%;border-radius:4px}
+.A .empty{font-size:var(--t13);color:var(--mut);margin-top:8px}
+.A .jump{display:flex;gap:4px;position:sticky;top:0;z-index:5;background:var(--bg);padding:6px 0;margin:0 -12px 8px;padding-left:12px;padding-right:12px}
+.A .jb{all:unset;box-sizing:border-box;height:36px;border-radius:999px;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font:600 var(--t15)/1 system-ui,sans-serif;color:var(--mut);cursor:pointer;gap:6px;position:relative}
+.A .jb::after{content:"";position:absolute;inset:-4px 0}
+.A .jb[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--onacc)}
+.A .jb i{width:8px;height:8px;border-radius:50%;display:inline-block}
+.A .tabs{display:flex;gap:2px;background:var(--chip);border:1px solid var(--line);border-radius:999px;padding:2px;height:36px;margin:0 0 12px}
+.A .tab{all:unset;box-sizing:border-box;height:30px;border-radius:999px;display:flex;align-items:center;justify-content:center;font:600 var(--t15)/1 system-ui,sans-serif;color:var(--mut);cursor:pointer;gap:6px;position:relative}
+.A .tab::after{content:"";position:absolute;inset:-6px 0}
+.A .tab[aria-pressed=true]{background:var(--acc);color:var(--onacc)}
+.A .band{margin-bottom:12px;display:flex;flex-direction:column}
+.A .band>.card{margin-bottom:0;flex:1;display:flex;flex-direction:column;justify-content:space-between}
+.A .mrow{display:grid;grid-template-columns:96px minmax(0,1fr) 30px 34px;gap:4px 6px;align-items:center;min-height:46px;border-bottom:1px solid var(--line);padding:2px 0}
+.A .mrow:last-of-type{border-bottom:0}
+.A .mrow .n{font-weight:600;font-size:var(--t15);line-height:1.2}.A .mrow .n small{white-space:nowrap;display:block;font-weight:400;font-size:var(--t13);color:var(--mut)}
+.A .us{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 0 0 0;margin:0}
+.A .us::-webkit-scrollbar{display:none}
+.A .copy{display:flex;align-items:center;gap:8px;min-height:44px;font-size:var(--t15);border-bottom:1px solid var(--line)}
+.A .copy span{flex:1}
+.A .wrow{display:flex;align-items:center;gap:8px;min-height:52px;border-top:1px solid var(--line)}
+.A .wrow .grow{flex:1}.A .wrow .trk{margin-top:6px}
+.A .acts{display:flex;gap:8px;min-height:48px;align-items:center;padding-top:6px}
+.A .acts .btn{flex:1;justify-content:center}
+.A .ex .meter{margin:4px 0}.A .ex .meter .stat{min-height:22px}
+.A .bars{display:flex;align-items:flex-end;gap:8px;height:80px}
+.A .bars div{flex:1;text-align:center;font-size:var(--t13);color:var(--mut);display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.A .bars i{display:block;border-radius:4px 4px 0 0;background:var(--ex);min-height:3px;margin-bottom:2px}
+.A .bars .tod{color:var(--ink);font-weight:700}
+.A .last{display:flex;align-items:center;gap:8px;min-height:40px;font-size:var(--t15)}
+.A .qa{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:4px 0}
+.A .qa::-webkit-scrollbar{display:none}
+.A .spark{width:120px;height:48px;flex:none}
+.A .o1 #b-meals,.A .o1 #b-ex{min-height:420px}.A .o1 #b-wt{min-height:210px}
+.A .stats3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}.A .stats3 div{background:var(--sunk);border-radius:10px;padding:6px 8px}.A .stats3 b{display:block;font-size:var(--t15);font-weight:600}
+.A .foot{font-size:var(--t13);color:var(--mut);text-align:center;padding:4px 0 16px}
+.A .step{display:inline-flex;align-items:center;gap:6px}
+.A .step b{min-width:56px;text-align:center;font-size:var(--t15)}
+.A .kv{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.sheet{position:absolute;left:0;right:0;bottom:0;max-height:86%;overflow:auto;background:var(--card);border-top:1px solid var(--line);border-radius:18px 18px 0 0;padding:8px 16px 18px;transform:translateY(105%);transition:transform .25s;z-index:8;box-shadow:0 -8px 24px #0006}
+.sheet.on{transform:none}
+.dim{position:absolute;inset:0;background:#0007;z-index:7;display:none}.dim.on{display:block}
+.grab{width:40px;height:4px;border-radius:2px;background:var(--line);margin:4px auto 10px}
+.opt{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:12px;width:100%;min-height:52px;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px}
+.opt small{display:block;font-size:12px;color:var(--mut)}
+.opt:focus-visible{outline:3px solid var(--acc)}
+.toast{position:absolute;left:14px;right:14px;bottom:16px;background:var(--ink);color:var(--bg);border-radius:12px;padding:8px 8px 8px 14px;font-weight:600;font-size:13px;opacity:0;transition:opacity .2s;pointer-events:none;z-index:10;display:flex;gap:8px;align-items:center}
+.toast.on{opacity:1;pointer-events:auto}
+.toast span{flex:1}
+.toast button{all:unset;cursor:pointer;font-weight:800;padding:10px;color:var(--bg);text-decoration:underline}
+table{border-collapse:collapse;width:100%;font-size:12.5px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:6px 7px;text-align:left;vertical-align:top}
+th{background:var(--accs);color:var(--acct)}
+.tw{overflow-x:auto;margin-top:8px}.ok{color:#59B37A;font-weight:800}
+.note2{background:var(--sunk);border-radius:10px;padding:8px 10px;font-size:12px;color:var(--mut);margin-top:8px}
+#meas{position:absolute;left:-9999px;top:0;width:360px;visibility:hidden}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Get Set Go home page: Before, Option 1, Option 2</h1>
+<span class="label">Design sample - nothing built</span>
+<p class="sm" style="margin:2px 0 6px"><b>Clickable prototype.</b> Tap the usual foods, the plus buttons, water, quick exercise and weight. Every number that is not in the real page is made up for the drawing. No function is removed.</p>
+<div class="ctl">
+ <div class="seg" id="vtabs" role="group" aria-label="Layout"><button data-v="before" aria-pressed="true">Before</button><button data-v="o1" aria-pressed="false">Option 1</button><button data-v="o2" aria-pressed="false">Option 2</button><button data-v="fn" aria-pressed="false">Functions</button><button data-v="cmp" aria-pressed="false">Compare</button></div>
+ <div class="seg" role="group" aria-label="Look"><button id="bN" aria-pressed="true">Night</button><button id="bD" aria-pressed="false">Day</button></div>
+</div>
+<div class="hint" id="hint"></div>
+<div id="stage">
+ <div class="phone" id="phone"><div id="top"></div><div class="scr" id="scr"></div>
+  <div class="dim" id="dim"></div><div class="sheet" id="sheet" role="dialog"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"><span id="tt"></span><button id="tu" class="hide">Undo</button></div></div>
+ <div class="note2" id="stat" aria-live="polite"></div>
+</div>
+<div id="fn" class="hide"></div><div id="cmp" class="hide"></div>
+</div>
+<div id="meas" class="phone"><div class="scr" id="mscr" style="overflow:visible;height:auto;flex:none"></div></div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var BUDGET=2215,WGOAL=2500,TG={p:100,c:250,f:70};
+var GUIDE={b:554,l:775,d:665,s:221};
+var MEALS=[['b','Breakfast',25],['l','Lunch',35],['d','Dinner',30],['s','Snack',10]];
+var FOOD={brown:{n:'Brown Bread',k:80,p:3,c:15,f:1},tea:{n:'My tea 250 g',k:60,p:2,c:8,f:2},egg:{n:'Egg chicken omelet with cheese',k:220,p:14,c:2,f:17},qeema:{n:'Qeema Laziza international',k:340,p:20,c:10,f:24}};
+var USUAL={b:['brown','tea','egg'],l:['brown','tea','egg'],d:['qeema'],s:['tea','egg','qeema']};
+var S={v:'before',tab:'meals',jump:'meals',eaten:{b:[],l:[],d:[],s:[]},water:0,ex:[],w:87.5,wstep:87.5,wlog:[89.1,88.8,88.5,88.2,88.0,87.8,87.5],copyAsk:true,undo:null,day:6};
+var EXQ={walk:['Walk',15,60],run:['Run',10,110],cycle:['Cycle',20,120],yoga:['Yoga',20,70]};
+var WEEKMIN=[0,30,45,0,25,40];
+function nf(n){return Number(n).toLocaleString('en-US')}
+function eaten(){var t={k:0,p:0,c:0,f:0};for(var m in S.eaten)S.eaten[m].forEach(function(i){var f=FOOD[i];t.k+=f.k;t.p+=f.p;t.c+=f.c;t.f+=f.f});return t}
+function mk(m){var k=0;S.eaten[m].forEach(function(i){k+=FOOD[i].k});return k}
+function exMin(){var t=0;S.ex.forEach(function(e){t+=e[1]});return t}
+function exKcal(){var t=0;S.ex.forEach(function(e){t+=e[2]});return t}
+var IC={dots:'<svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="1.2"/><circle cx="12" cy="12" r="1.2"/><circle cx="12" cy="19" r="1.2"/></svg>',menu:'<svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',cal:'<svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4M9 15l2 2 4-4"/></svg>',info:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>',plus:'<svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>',scan:'<svg viewBox="0 0 24 24"><path d="M4 8V5h3M17 5h3v3M20 16v3h-3M7 19H4v-3M7 9v6M10 9v6M13 9v6M16 9v6"/></svg>',chev:'<svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>',minus:'<svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg>',drop:'<svg viewBox="0 0 24 24"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/></svg>',flame:'<svg viewBox="0 0 24 24"><path d="M12 3c1 4 5 6 5 11a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-4 0-7 1-10z"/></svg>'};
+function toast(m,u){$('tt').textContent=m;$('tu').classList.toggle('hide',!u);S.undo=u||null;var t=$('toast');t.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(function(){t.classList.remove('on')},4200)}
+$('tu').onclick=function(){if(S.undo){S.undo();S.undo=null;$('tt').textContent='Change undone.';$('tu').classList.add('hide');render()}};
+function sheet(h){$('sheet').innerHTML='<div class="grab"></div>'+h;$('sheet').classList.add('on');$('dim').classList.add('on')}
+function closeSheet(){$('sheet').classList.remove('on');$('dim').classList.remove('on')}
+$('dim').onclick=closeSheet;
+function ring(sz,sw){var e=eaten().k,r=(sz-sw)/2,C=2*Math.PI*r,fr=Math.min(1,e/BUDGET);return '<svg width="'+sz+'" height="'+sz+'" viewBox="0 0 '+sz+' '+sz+'" role="img" aria-label="'+nf(BUDGET-e)+' kcal left"><circle cx="'+sz/2+'" cy="'+sz/2+'" r="'+r+'" fill="none" stroke="var(--trk)" stroke-width="'+sw+'"/><circle cx="'+sz/2+'" cy="'+sz/2+'" r="'+r+'" fill="none" stroke="var(--acc)" stroke-width="'+sw+'" stroke-linecap="round" stroke-dasharray="'+(C*fr)+' '+C+'" transform="rotate(-90 '+sz/2+' '+sz/2+')"/></svg>'}
+function spark(){var a=S.wlog,mn=Math.min.apply(null,a)-0.3,mx=Math.max.apply(null,a)+0.3,pts=a.map(function(v,i){return (4+i*(112/(a.length-1)))+','+(44-(v-mn)/(mx-mn)*40)}).join(' ');return '<svg class="spark" viewBox="0 0 120 48" role="img" aria-label="Weight trend, six weeks, down from '+a[0]+' to '+a[a.length-1]+' kg"><polyline points="'+pts+'" fill="none" stroke="var(--wt)" stroke-width="2.5" stroke-linejoin="round"/><circle cx="'+pts.split(' ').pop().split(',')[0]+'" cy="'+pts.split(' ').pop().split(',')[1]+'" r="3.5" fill="var(--wt)"/></svg>'}
+/* ---------- actions ---------- */
+function addFood(m,k){S.eaten[m].push(k);toast('Added '+FOOD[k].n+' to '+MEALS.filter(function(x){return x[0]===m})[0][1],function(){S.eaten[m].pop()});render()}
+function mealMenu(m){var n=MEALS.filter(function(x){return x[0]===m})[0][1];sheet('<b class="serif" style="font-size:16px">'+n+'</b>'+[['Open meal page',''],['Repeat yesterday','Copy what you ate yesterday onto this day'],['Plan it like yesterday','Copy yesterday’s plan, not what you ate'],['Add a saved meal','Pick one of your saved meals'],['Save this meal','Save this meal so you can use it again']].map(function(r){return '<button class="opt" data-a="mm" data-k="'+r[0]+'"><span>'+r[0]+(r[1]?'<small>'+r[1]+'</small>':'')+'</span></button>'}).join(''))}
+function dayMenu(){sheet('<b class="serif" style="font-size:16px">Day actions</b>'+['Undo','Redo','Choose a date','Repeat yesterday','Copy a day','Share today’s food','Food reminders','Log weight','Log blood pressure','Plan tomorrow','Fasting today','Habit notes','Shopping list','Recently deleted','Delete this day'].map(function(r){return '<button class="opt" data-a="dm" data-k="'+r+'">'+r+'</button>'}).join(''))}
+function targetsSheet(){var e=eaten();sheet('<b class="serif" style="font-size:16px">Macros today</b><p class="sm" style="font-size:13px">Your targets for today. Tap Edit targets on the Macros page to change them.</p>'+[['Protein',e.p,TG.p,'var(--p)'],['Carbs',e.c,TG.c,'var(--c)'],['Fat',e.f,TG.f,'var(--f)']].map(function(r){return '<div style="margin:10px 0"><div style="display:flex;justify-content:space-between;font-size:15px"><span>'+r[0]+'</span><b>'+r[1]+' of '+r[2]+' g</b></div><div style="height:8px;border-radius:4px;background:var(--trk);overflow:hidden;margin-top:4px"><i style="display:block;height:100%;width:'+Math.min(100,r[1]/r[2]*100)+'%;background:'+r[3]+'"></i></div></div>'}).join('')+'<button class="opt" data-a="toast" data-k="Opens the Macros page">Open the Macros page</button>')}
+function streakInfo(){sheet('<b class="serif" style="font-size:16px">Your streak</b><p style="font-size:15px">A streak counts the days in a row on which you logged food. You have 2 days. (Wording of this sheet is a guess for the drawing.)</p>')}
+/* ---------- BEFORE ---------- */
+function bMeal(m,nm,pc){var g=GUIDE[m],h='<div class="card meal"><div class="mh"><b>'+nm+'</b><span style="margin-left:6px">About '+g+' kcal</span><span style="flex:1"></span><button class="ib" data-a="mm0" data-k="'+m+'" aria-label="More for '+nm+'" style="width:40px;height:40px">'+IC.dots+'</button><button class="plus" data-a="addto" data-k="'+nm+'" aria-label="Add food to '+nm+'" style="margin-left:0">+</button></div>';
+ if(S.eaten[m].length)h+='<div style="font-size:14px;margin-top:4px">'+S.eaten[m].map(function(i){return FOOD[i].n}).join(', ')+' · '+mk(m)+' kcal</div>';
+ h+='<div style="font-size:12px;color:var(--mut);margin-top:6px">Your usual</div><div>'+USUAL[m].map(function(k){return '<button class="chip" data-a="usual" data-m="'+m+'" data-k="'+k+'">'+FOOD[k].n+'</button>'}).join('')+'</div></div>';return h}
+function before(){var e=eaten(),h='<div class="pad">';
+ h+='<div style="margin-bottom:12px"><span class="streak">'+IC.flame.replace('<svg','<svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"')+' 2 day streak <button class="ib" data-a="streak" aria-label="About the streak" style="width:28px;height:28px">'+IC.info.replace('<svg','<svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"')+'</button></span></div>';
+ h+='<div class="card"><div class="ring">'+ring(130,14)+'<div><div style="font-size:30px;font-weight:700;line-height:1.1">'+nf(BUDGET-e.k)+'</div><div style="font-size:14px;color:var(--mut)">kcal left</div><div style="margin-top:10px;font-size:15px">Budget <b>'+nf(BUDGET)+'</b></div><div style="font-size:15px">Eaten <b>'+nf(e.k)+'</b></div></div></div></div>';
+ h+='<div class="card"><div style="font-size:17px;font-weight:700">Macros today <span style="font-size:12px;font-weight:400;color:var(--mut)">Tap for targets</span></div><div class="macs" data-a="targets" tabindex="0" role="button">'+[['Protein',e.p,TG.p,'var(--p)'],['Carbs',e.c,TG.c,'var(--c)'],['Fat',e.f,TG.f,'var(--f)'],['Fibre',0,25,'var(--ml)']].map(function(r){return '<div class="mac" style="border-color:'+r[3]+'"><div style="color:var(--mut);font-size:13px">'+r[0]+'</div><b style="font-size:20px">'+r[1]+' g</b><div style="font-size:12px;color:var(--mut)">of '+r[2]+' g</div></div>'}).join('')+'</div>'+(e.k===0?'<div style="font-size:13px;color:var(--mut);margin-top:8px">Nothing logged yet. Your first food fills these.</div>':'')+'</div>';
+ h+='<div class="card"><div style="font-size:17px;font-weight:700;margin-bottom:8px">This week</div><div class="week">'+['Mon 21','Tue 22','Wed 23','Thu 24','Fri 25','Sat 26','Sun 27'].map(function(d,i){return '<button class="wd'+(i===S.day?' on':'')+'" data-a="day" data-k="'+i+'" style="all:unset;box-sizing:border-box;flex:1;text-align:center;border-radius:12px;padding:6px 0;font-size:12px;cursor:pointer;border:1px solid var(--line)'+(i===S.day?';background:var(--acc);color:var(--onacc);font-weight:700':'')+'">'+d.split(' ')[0]+'<br>'+d.split(' ')[1]+'</button>'}).join('')+'</div></div>';
+ h+='<div class="card tile" id="b-ex"><div><b>Exercise</b><small>'+(S.ex.length?exMin()+' min today':'Nothing added yet')+'</small></div><button class="plus" data-a="toast" data-k="Opens Add activity" aria-label="Add activity">+</button></div>';
+ h+='<div class="card tile" id="b-wt" style="display:block"><div style="display:flex;align-items:center"><div><b>Weight</b><small>'+S.w.toFixed(1)+' kg of goal 83 kg</small></div><button class="plus" data-a="toast" data-k="Opens Log weight" aria-label="Log weight">+</button></div><div class="trk"><i style="width:'+Math.round((96-S.w)/(96-83)*100)+'%"></i></div></div>';
+ h+='<div id="b-meals">';if(S.copyAsk)h+='<div class="card" style="display:flex;align-items:center;gap:12px"><b style="font-size:16px;flex:1">Copy yesterday?</b><button class="btn2 fill" data-a="copyyes">Yes</button></div>';
+ MEALS.forEach(function(m){h+=bMeal(m[0],m[1],m[2])});
+ h+='<div style="display:flex;gap:12px;margin:4px 0 12px"><button class="btn2 fill" data-a="toast" data-k="Opens Add food">Add food</button><button class="btn2" data-a="toast" data-k="Opens the scanner">Scan a food</button></div>';
+ h+='<div class="card"><div style="display:flex;align-items:center;gap:8px"><div style="flex:1"><b style="font-size:17px">Water</b><div style="font-size:13px;color:var(--mut)">'+nf(S.water)+' ml of '+nf(WGOAL)+' ml</div></div><button class="btn3" data-a="water">+ 1 glass</button><button class="ib" data-a="toast" data-k="Opens the Water page" aria-label="Water page">'+IC.chev+'</button></div></div>';
+ h+='</div><div class="note">Your food diary is kept on this phone only.</div></div>';return h}
+function topB(){return '<div class="B"><div class="bar"><b>Get Set Go</b><span style="flex:1"></span><button class="ib" data-a="day" aria-label="Day actions">'+IC.dots+'</button><button class="ib" data-a="toast" data-k="Opens the app Menu" aria-label="Menu">'+IC.menu+'</button></div></div>'}
+/* ---------- AFTER shared ---------- */
+function topA(){return '<div class="A"><div class="bar"><span class="t">Get Set Go</span><span class="streak">'+IC.flame.replace('<svg','<svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2"')+'&nbsp;2 day streak<button class="ib" data-a="streak" aria-label="About the streak">'+IC.info+'</button></span><span class="sp"></span><button class="ib" data-a="day" aria-label="Day actions">'+IC.cal+'</button><button class="ib" data-a="toast" data-k="Opens the app Menu" aria-label="Menu">'+IC.menu+'</button></div></div>'}
+function weekA(){return '<div class="week">'+['Mon 21','Tue 22','Wed 23','Thu 24','Fri 25','Sat 26','Sun 27'].map(function(d,i){var p=d.split(' ');return '<button class="wd'+(i===S.day?' on':'')+'" data-a="day2" data-k="'+i+'" aria-label="'+d+'"'+(i===S.day?' aria-current="date"':'')+'>'+p[0]+'<b>'+p[1]+'</b></button>'}).join('')+'</div>'}
+function heroA(){var e=eaten(),exm=exMin();var h='<div class="card"><div class="hero">'+ring(112,12).replace('</svg>','<text x="56" y="54" text-anchor="middle" font-size="22" font-weight="700" fill="var(--ink)" font-family="Georgia,serif">'+nf(BUDGET-e.k)+'</text><text x="56" y="72" text-anchor="middle" font-size="13" fill="var(--mut)">kcal left</text></svg>')+'<div style="flex:1"><div class="stat"><span class="lab">Budget</span><b>'+nf(BUDGET)+'</b></div><div class="stat"><span class="lab">Eaten</span><b>'+nf(e.k)+'</b></div><div class="stat"><span class="lab">Burned</span><b>'+nf(exKcal())+'</b></div><div class="stat"><span class="lab">Exercise</span><b>'+exm+' of 30 min</b></div></div></div>';
+ h+='<button class="mb m3" data-a="targets" style="all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:10px;width:100%" aria-label="Macros today. Tap for targets">'+[['Protein',e.p,TG.p,'var(--p)'],['Carbs',e.c,TG.c,'var(--c)'],['Fat',e.f,TG.f,'var(--f)']].map(function(r){return '<span style="display:block"><span class="lab" style="display:flex;justify-content:space-between"><span style="white-space:nowrap">'+r[0]+'</span><span style="white-space:nowrap">'+r[1]+'/'+r[2]+'</span></span><span class="trk" style="display:block"><i style="display:block;width:'+Math.min(100,r[1]/r[2]*100)+'%;background:'+r[3]+'"></i></span></span>'}).join('')+'</button>';
+ if(e.k===0)h+='<div class="empty">Nothing logged yet. Your first food fills these. · Tap the bars for targets (grams).</div>';
+ return h+'</div>'}
+function mealsBody(){var h='';
+ if(S.copyAsk)h+='<div class="copy"><span>Copy yesterday?</span><button class="btn fill" data-a="copyyes">Yes</button></div>';
+ MEALS.forEach(function(m){var g=GUIDE[m[0]],k=mk(m[0]);h+='<div class="mrow"><div class="n">'+m[1]+'<small>'+(k?k+' of ':'About ')+g+' kcal</small></div><div class="us">'+USUAL[m[0]].map(function(x){return '<button class="chip" data-a="usual" data-m="'+m[0]+'" data-k="'+x+'" aria-label="Add '+FOOD[x].n+' to '+m[1]+'">'+FOOD[x].n+'</button>'}).join('')+'</div><button class="ib" data-a="mm0" data-k="'+m[0]+'" aria-label="More for '+m[1]+'">'+IC.dots+'</button><button class="btn sq fill" data-a="addto" data-k="'+m[1]+'" aria-label="Add food to '+m[1]+'">'+IC.plus+'</button></div>'});
+ h+='<div class="wrow"><span style="color:var(--wt);display:flex"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z"/></svg></span><div class="grow"><div style="display:flex;justify-content:space-between;font-size:15px"><b style="font-weight:600">Water</b><span class="lab">'+nf(S.water)+' of '+nf(WGOAL)+' ml</span></div><div class="trk"><i style="width:'+Math.min(100,S.water/WGOAL*100)+'%;background:var(--wt)"></i></div></div><button class="chip add" data-a="water">+ 1 glass</button><button class="ib" data-a="toast" data-k="Opens the Water page" aria-label="Water page">'+IC.chev+'</button></div>';
+ h+='<div class="acts"><button class="btn fill" data-a="toast" data-k="Opens Add food">'+IC.plus+' Add food</button><button class="btn" data-a="toast" data-k="Opens the scanner">'+IC.scan+' Scan a food</button></div>';
+ return h}
+function exBody(){var m=exMin(),k=exKcal(),h='<div class="meter"><div class="stat"><span>Minutes today</span><b>'+m+' of 30 min</b></div><div class="trk"><i style="width:'+Math.min(100,m/30*100)+'%;background:var(--ex)"></i></div></div><div class="meter"><div class="stat"><span>Calories burned</span><b>'+k+' of 300 kcal</b></div><div class="trk"><i style="width:'+Math.min(100,k/300*100)+'%;background:var(--ex)"></i></div></div>';
+ h+='<div class="last"><span style="color:var(--ex);display:flex"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M13 4a1.5 1.5 0 1 0 0 .1M8 21l3-6-2-3 4-3 3 3h3M11 15l4 2v4"/></svg></span><span style="flex:1">'+(S.ex.length?S.ex[S.ex.length-1][0]+' · '+S.ex[S.ex.length-1][1]+' min · '+S.ex[S.ex.length-1][2]+' kcal · today':'Last: Walk · 40 min · 180 kcal · Dec 26')+'</span></div>';
+ var tm=WEEKMIN.concat([m]),mx=Math.max.apply(null,tm.concat([30])),dn=['M','T','W','T','F','S','S'];
+ h+='<div class="lab" style="margin-top:4px">This week, minutes a day</div><div class="bars">'+tm.map(function(v,i){return '<div class="'+(i===6?'tod':'')+'"><i style="height:'+(v/mx*44)+'px"></i>'+dn[i]+'</div>'}).join('')+'</div>';
+ var wm=0,wk=0;tm.forEach(function(v){wm+=v});wk=Math.round(wm*4.4);h+='<div class="lab">This week: '+wm+' min · about '+wk+' kcal burned</div>';
+ h+='<div class="qa">'+Object.keys(EXQ).map(function(k){var e=EXQ[k];return '<button class="chip" data-a="exq" data-k="'+k+'">'+e[0]+' '+e[1]+' min</button>'}).join('')+'</div>';return h}
+function wtBody(){var d=(S.w-83).toFixed(1),pr=Math.round((96-S.w)/(96-83)*100),h='<div style="display:flex;align-items:center;gap:12px"><div style="flex:1"><div class="kv"><span class="big" style="font-size:28px">'+S.w.toFixed(1)+'</span><span style="font-size:15px">kg</span></div><div class="lab">of goal 83 kg · '+d+' kg to go</div></div>'+spark()+'</div><div class="trk" style="height:8px;margin-top:8px"><i style="width:'+pr+'%;background:var(--wt)"></i></div><div class="stats3"><div><span class="lab">Start</span><b>96.0 kg</b></div><div><span class="lab">Change</span><b>'+(S.w-96).toFixed(1)+' kg</b></div><div><span class="lab">This week</span><b>'+(S.w-S.wlog[S.wlog.length-2]).toFixed(1)+' kg</b></div></div>';return h}
+function wtLog(){return '<div class="step"><button class="btn sq" data-a="wm" aria-label="Lower">'+IC.minus+'</button><b>'+S.wstep.toFixed(1)+'</b><button class="btn sq" data-a="wp" aria-label="Higher">'+IC.plus+'</button><button class="btn fill" data-a="wlog">Log</button></div>'}
+function bandMeals(){return '<div class="band" id="b-meals"><div class="card"><div class="ct"><h3>Meals and water</h3><span class="r">'+nf(eaten().k)+' of '+nf(BUDGET)+' kcal</span></div>'+mealsBody()+'</div></div>'}
+function bandEx(){return '<div class="band ex" id="b-ex"><div class="card"><div class="ct"><h3>Exercise</h3><span class="r"></span><button class="btn fill" style="margin-left:auto" data-a="toast" data-k="Opens Add activity">'+IC.plus+' Add activity</button></div>'+exBody()+'</div></div>'}
+function bandWt(){return '<div class="band" id="b-wt"><div class="card"><div class="ct"><h3>Weight</h3>'+'<span style="margin-left:auto">'+wtLog()+'</span></div>'+wtBody()+'</div></div>'}
+function opt1(){var h='<div class="pad o1">'+weekA()+heroA();
+ h+='<div class="jump" id="jump">'+[['meals','Meals','var(--ml)',40],['ex','Exercise','var(--ex)',40],['wt','Weight','var(--wt)',20]].map(function(j){return '<button class="jb" data-a="jump" data-k="'+j[0]+'" style="flex:'+j[3]+'" aria-pressed="'+(S.jump===j[0])+'">'+j[1]+'</button>'}).join('')+'</div>';
+ h+=bandMeals()+bandEx()+bandWt()+'<div class="foot">Your food diary is kept on this phone only.</div></div>';return h}
+function opt2(){var h='<div class="pad">'+weekA()+heroA();
+ h+='<div class="tabs" role="tablist">'+[['meals','Meals',1],['ex','Exercise',1],['wt','Weight',1]].map(function(j){return '<button class="tab" role="tab" data-a="tab" data-k="'+j[0]+'" style="flex:'+j[2]+'" aria-pressed="'+(S.tab===j[0])+'">'+j[1]+'</button>'}).join('')+'</div>';
+ if(S.tab==='meals')h+=bandMeals();if(S.tab==='ex')h+=bandEx();if(S.tab==='wt')h+=bandWt();
+ h+='<div class="foot">Your food diary is kept on this phone only.</div></div>';return h}
+/* ---------- render ---------- */
+function body(){return S.v==='before'?before():S.v==='o1'?opt1():opt2()}
+function topH(){return S.v==='before'?topB():topA()}
+function render(){var s=$('scr'),t=s.scrollTop;$('top').innerHTML=topH();s.className='scr '+(S.v==='before'?'B':'A');s.innerHTML='<div class="in">'+body()+'</div>';s.style.scrollBehavior='auto';s.scrollTop=t;s.style.scrollBehavior='';stat()}
+function measure(v,tab){var sv={v:S.v,tab:S.tab};S.v=v;if(tab)S.tab=tab;var m=$('mscr');m.className='scr '+(v==='before'?'B':'A');m.innerHTML='<div class="in">'+body()+'</div>';var tot=m.firstElementChild.offsetHeight,r={tot:tot+(v==='before'?56:52)};
+ ['meals','ex','wt'].forEach(function(k){var e=m.querySelector('#b-'+k);if(e)r[k]=e.offsetHeight+12});
+ var hd=m.querySelector('.card');r.hero=v==='before'?0:hd.offsetHeight;S.v=sv.v;S.tab=sv.tab;return r}
+function dims(){var o={before:measure('before'),o1:measure('o1'),m:measure('o2','meals'),e:measure('o2','ex'),w:measure('o2','wt')};return o}
+function stat(){var d=dims(),x=S.v==='before'?d.before.tot:S.v==='o1'?d.o1.tot:d[{meals:'m',ex:'e',wt:'w'}[S.tab]].tot;$('stat').innerHTML='Page height now: <b>'+x+' dp</b> (the phone shows about 708 dp at once under the title bar).'}
+function pct3(r){var t=r.meals+r.ex+r.wt;return Math.round(r.meals/t*100)+' / '+Math.round(r.ex/t*100)+' / '+Math.round(r.wt/t*100)}
+/* ---------- tables ---------- */
+var FN=[
+['Day streak chip (2 day streak) with its info icon','Chip under the title bar, info icon 28 dp','Chip in the title bar, info icon beside it','same sheet'],
+['Calorie ring: kcal left, Budget, Eaten (and the kcal pill opens My Journey)','Large card, ring 130 dp','Summary card, ring 112 dp, plus Burned and Exercise minutes beside it','richer, smaller'],
+['Macros today: protein, carbs, fat; Tap for targets; side scroll; empty text','Own card with a side-scrolling row','Three bars in the summary card; the same targets sheet; the empty text','side scroll not needed for three bars (fibre is on the Macros page)'],
+['This week strip, Mon to Sun, today selected','Own card','Slim strip at the top, 44 dp','one row, no card'],
+['Exercise: Add activity (+)','Tile with a plus button','Exercise band: Add activity button, minutes, kcal burned, last activity, week bars, quick add','richer'],
+['Weight: 87.5 kg of goal 83 kg, progress bar, plus button','Tile with a plus button','Weight band: figure, goal, kg to go, bar, trend line, quick log (− + Log)','richer'],
+['Copy yesterday? Yes','Own card','One line at the top of Meals','same Yes button'],
+['Breakfast, Lunch, Dinner, Snack with About N kcal','Four cards','Four rows of 56 dp inside one card','guides unchanged'],
+['Meal three-dot menu: Open meal page, Repeat yesterday, Plan it like yesterday, Add a saved meal, Save this meal','Dots button','Dots button, same sheet','unchanged'],
+['Add food to a meal (plus)','Plus button','Plus button, same standard size','unchanged'],
+['Your usual chips (one tap logs, Undo)','Chips under each meal, wrapping','Chips in the meal row, sliding sideways','one tap, same Undo'],
+['Add food and Scan a food buttons','Two 48 dp buttons','Two 34 dp buttons, in the Meals band','same words'],
+['Water: ml of 2,500, + 1 glass, chevron to the Water page','Own card','Row at the end of Meals (water stays with meals)','same'],
+['Footer: Your food diary is kept on this phone only','Bottom','Bottom','same'],
+['Day actions menu: Undo, Redo, Choose a date, Repeat yesterday, Copy a day, Share today’s food, Food reminders, Log weight, Log blood pressure, Plan tomorrow, Fasting today, Habit notes, Shopping list, Recently deleted, Delete this day','Three-dot button in the title bar','Calendar icon in the title bar (as approved, Day actions); same list','list not changed'],
+['App Menu button','Title bar','Title bar','same'],
+['Overlay notes (offline, guest, planning day, fasting day, retention)','Cards in the list','Same notes above the week strip (not drawn)','not drawn in the sample']];
+function fnTable(){var h='<p class="sm"><b>'+FN.length+' functions, all kept.</b> The words are the words of the app. Notes in the last column say what is new. <b>Option 1</b> is one main page and keeps the 40 / 40 / 20 split (meals / exercise / weight). <b>Option 2</b> uses three equal tabs and does not need the split (Asad, 10:19 p.m.).</p><div class="tw"><table><tr><th>Function</th><th>Before</th><th>Option 1 and 2</th><th>Note</th></tr>';FN.forEach(function(r){h+='<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td><span class="ok">&#10003;</span> '+r[2]+'</td><td>'+r[3]+'</td></tr>'});return h+'</table></div>'}
+function cmpTable(){var d=dims(),b=d.before,o=d.o1;
+ var rows='<tr><th></th><th>Before</th><th>Option 1</th><th>Option 2</th></tr>'
+ +'<tr><td>Page height, empty day</td><td>'+b.tot+' dp</td><td>'+o.tot+' dp</td><td>Meals tab '+d.m.tot+', Exercise tab '+d.e.tot+', Weight tab '+d.w.tot+' dp</td></tr>'
+ +'<tr><td>Scrolling beyond one screen (708 dp)</td><td>'+Math.max(0,b.tot-708)+' dp</td><td>'+Math.max(0,o.tot-708)+' dp</td><td>'+Math.max(0,d.m.tot-708)+' / '+Math.max(0,d.e.tot-708)+' / '+Math.max(0,d.w.tot-708)+' dp (tab by tab)</td></tr>'
+ +'<tr><td>Space for meals / exercise / weight (the 40 / 40 / 20 rule is for a single page only: Before and Option 1)</td><td>'+pct3(b)+' % of the three parts</td><td>'+pct3(o)+' % of the three bands (rule met: one main page)</td><td>Not needed. With tabs the page is not one page. Three equal tabs, each tab is one part.</td></tr>'
+ +'<tr><td colspan="4"><b>Taps and scrolling for common jobs</b></td></tr>'
+ +'<tr><td>Log a usual food</td><td>1 tap (chip), after scrolling to the meal</td><td>1 tap, meals are near the top</td><td>1 tap on the Meals tab</td></tr>'
+ +'<tr><td>Add 1 glass of water</td><td>1 tap, after a long scroll to the bottom</td><td>1 tap, end of the Meals band</td><td>1 tap on the Meals tab</td></tr>'
+ +'<tr><td>Add a walk of 15 minutes</td><td>3 taps (Add activity plus, pick, save)</td><td>1 tap (quick chip), 1 scroll to the band or 1 tap on the jump bar</td><td>2 taps (Exercise tab, chip)</td></tr>'
+ +'<tr><td>Log today’s weight</td><td>3 taps (plus, type, save)</td><td>2 taps (Log; the figure is preset to the last weight)</td><td>2 taps (Weight tab, Log)</td></tr>'
+ +'<tr><td>See exercise and weight status</td><td>2 tiles with a number each</td><td>Exercise and Weight bands with minutes, kcal, last activity, week, trend</td><td>One tap on a tab</td></tr>'
+ +'<tr><td>Standard sizes</td><td>Buttons 38, 40 and 48 dp; text 12 to 20 sp, eight sizes</td><td colspan="2">One button height (34 dp drawn, 44 dp touch), one text scale: 20, 16, 15 and 13 sp (28 sp only for the ring number)</td></tr>';
+ return '<p class="sm">Heights are measured on this drawing at 360 dp wide. The Before page is drawn from the list of items (not from the screenshots), with the sizes the app uses today; the real page can differ by about 10%. The exercise and weight numbers are made up.</p><div class="tw"><table>'+rows+'</table></div>'}
+/* ---------- events ---------- */
+document.addEventListener('click',function(e){var b=e.target.closest('[data-a],[data-v]');if(!b)return;
+ if(b.dataset.v){S.v=b.dataset.v;document.querySelectorAll('#vtabs button').forEach(function(x){x.setAttribute('aria-pressed',x.dataset.v===S.v)});var ph=S.v==='fn'||S.v==='cmp';$('stage').classList.toggle('hide',ph);$('fn').classList.toggle('hide',S.v!=='fn');$('cmp').classList.toggle('hide',S.v!=='cmp');if(S.v==='fn')$('fn').innerHTML=fnTable();if(S.v==='cmp')$('cmp').innerHTML=cmpTable();if(!ph){closeSheet();$('scr').scrollTop=0;render()}hint();return}
+ var a=b.dataset.a,k=b.dataset.k;
+ if(a==='usual')addFood(b.dataset.m,k);
+ else if(a==='water'){var pw=S.water;S.water=Math.min(WGOAL+500,S.water+250);toast('Added 1 glass of water (250 ml)',function(){S.water=pw});render()}
+ else if(a==='mm0')mealMenu(k);
+ else if(a==='mm'){closeSheet();toast(k+' opens as in the app')}
+ else if(a==='day'){dayMenu()}
+ else if(a==='dm'){closeSheet();toast(k+' works as in the app')}
+ else if(a==='day2'){S.day=+k;render();if(+k!==6)toast('Shows that day (drawn for today only)')}
+ else if(a==='targets')targetsSheet();
+ else if(a==='streak')streakInfo();
+ else if(a==='toast')toast(k);
+ else if(a==='addto')toast('Opens Add food to '+k);
+ else if(a==='copyyes'){var sv=JSON.stringify(S.eaten);S.eaten.b=['brown','tea'];S.eaten.l=['egg'];S.eaten.d=['qeema'];S.copyAsk=false;toast('Copied yesterday’s food',function(){S.eaten=JSON.parse(sv);S.copyAsk=true});render()}
+ else if(a==='exq'){var q=EXQ[k];S.ex.push([q[0],q[1],q[2]]);toast('Added '+q[0]+' '+q[1]+' min ('+q[2]+' kcal)',function(){S.ex.pop()});render()}
+ else if(a==='wm'){S.wstep=Math.round((S.wstep-0.1)*10)/10;render()}
+ else if(a==='wp'){S.wstep=Math.round((S.wstep+0.1)*10)/10;render()}
+ else if(a==='wlog'){var ow=S.w,ol=S.wlog.slice();S.w=S.wstep;S.wlog.push(S.w);S.wlog.shift();toast('Weight '+S.w.toFixed(1)+' kg logged',function(){S.w=ow;S.wlog=ol;S.wstep=ow});render()}
+ else if(a==='jump'){S.jump=k;var t=$('b-'+k);if(t)$('scr').scrollTo({top:t.offsetTop-52,behavior:'smooth'});render()}
+ else if(a==='tab'){S.tab=k;$('scr').scrollTop=0;render()}
+});
+document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.dataset&&e.target.dataset.a==='targets'&&e.target.tagName!=='BUTTON'){e.preventDefault();targetsSheet()}});
+function setTheme(t){document.documentElement.dataset.theme=t;$('bN').setAttribute('aria-pressed',t==='night');$('bD').setAttribute('aria-pressed',t==='day')}
+$('bN').onclick=function(){setTheme('night')};$('bD').onclick=function(){setTheme('day')};
+var HT={before:'Today’s page, drawn from the list of items. Scroll: exercise and weight are two small tiles, water is at the bottom.',o1:'Option 1, one page. Tap a usual food, + 1 glass, a quick exercise chip, Log weight. The Meals, Exercise and Weight bar jumps to a band.',o2:'Option 2, SugarScout style: one summary, then three equal tabs. The 40, 40, 20 rule is only for a single page, so Option 2 does not use it (Asad, 10:19 p.m.).',fn:'',cmp:''};
+function hint(){$('hint').textContent=HT[S.v]}
+hint();render();
+})();
+</script>
+</body>
+</html>
